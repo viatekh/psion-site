@@ -27,11 +27,12 @@ export function TopNav() {
         className="flex items-center gap-3 border-r border-b border-line px-4 py-4 font-mono text-[11px] uppercase tracking-[0.2em] text-accent sm:border-b-0 sm:px-5"
       >
         <Image
-          src="/brand/icon-bold-white.png"
+          src="/brand/logo-white.png"
           alt=""
-          width={41}
-          height={14}
-          className="h-3.5 w-auto shrink-0"
+          width={16}
+          height={22}
+          // Negative margin lets the mark sit taller than the text line without making the bar taller.
+          className="-my-[3px] h-[22px] w-auto shrink-0"
           preload
         />
         Psion Systems
