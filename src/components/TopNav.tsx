@@ -29,10 +29,10 @@ export function TopNav() {
         <Image
           src="/brand/logo-white.png"
           alt=""
-          width={16}
-          height={22}
+          width={20}
+          height={24}
           // Negative margin lets the mark sit taller than the text line without making the bar taller.
-          className="-my-[3px] h-[22px] w-auto shrink-0"
+          className="-my-1 h-6 w-auto shrink-0"
           preload
         />
         Psion Systems
