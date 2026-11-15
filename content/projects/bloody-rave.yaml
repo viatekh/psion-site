@@ -1,0 +1,26 @@
+client: Bloody Rave
+type: Club
+disciplines:
+  - Light
+placeholder: true
+sections:
+  - name: Lighting Install
+    description: Custom multiroom install
+    blurb: ''
+    videos: []
+    images: []
+location: Loft Studios, London
+date: '23.10.2026'
+designer: ''
+credits:
+  - label: Design and programming
+    value: Auratekh
+  - label: Install and deployment
+    value: Psion Systems
+  - label: Spec
+    value: AX3, AX1
+press: []
+blurb: ''
+videos: []
+localClips: []
+images: []

@@ -1,0 +1,23 @@
+client: 'Sub:Whomp'
+type: Club
+disciplines:
+  - Light
+  - LED
+placeholder: true
+sections:
+  - name: Lighting Design
+    description: ''
+    blurb: ''
+    videos: []
+    images: []
+location: Distillery N17, London
+date: '31.10.2026'
+designer: ''
+credits:
+  - label: Spec
+    value: Pixiflow, Custom, Dendrite MKII
+press: []
+blurb: ''
+videos: []
+localClips: []
+images: []
