@@ -185,7 +185,13 @@ export default config({
           label: "Paragraphs",
           itemLabel: (item) => item.value.slice(0, 60) || "(empty)",
         }),
-        services: textList("Services"),
+        services: fields.array(
+          fields.object({
+            name: fields.text({ label: "Service", validation: { isRequired: true } }),
+            detail: fields.text({ label: "One line on what it covers", multiline: true }),
+          }),
+          { label: "Services", itemLabel: (item) => item.fields.name.value || "Service" }
+        ),
         creating: textList("Creating"),
         founded: fields.text({ label: "Founded" }),
         director: fields.text({ label: "Director" }),

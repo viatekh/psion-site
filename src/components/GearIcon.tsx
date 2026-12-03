@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-type GearType = "deck" | "mixer" | "speaker" | "light" | "rigging";
+type GearType = "deck" | "mixer" | "speaker" | "light" | "rigging" | "mic" | "video" | "haze" | "cable";
 
 const icons: Record<GearType, ReactNode> = {
   deck: (
@@ -62,6 +62,47 @@ const icons: Record<GearType, ReactNode> = {
       <line x1="70" y1="20" x2="50" y2="80" />
       <line x1="70" y1="20" x2="90" y2="80" />
       <line x1="90" y1="20" x2="70" y2="80" />
+    </>
+  ),
+  mic: (
+    <>
+      <rect x="38" y="8" width="24" height="44" rx="12" />
+      <path d="M28 40 V44 A22 22 0 0 0 72 44 V40" />
+      <line x1="50" y1="66" x2="50" y2="84" />
+      <line x1="34" y1="92" x2="66" y2="92" />
+      <line x1="50" y1="84" x2="50" y2="92" />
+    </>
+  ),
+  video: (
+    <>
+      <rect x="8" y="30" width="62" height="40" rx="4" />
+      <circle cx="30" cy="50" r="11" />
+      <circle cx="30" cy="50" r="4" />
+      <line x1="70" y1="42" x2="92" y2="30" />
+      <line x1="70" y1="58" x2="92" y2="70" />
+      <line x1="16" y1="70" x2="16" y2="78" />
+      <line x1="62" y1="70" x2="62" y2="78" />
+    </>
+  ),
+  haze: (
+    <>
+      <rect x="8" y="58" width="42" height="28" rx="3" />
+      <line x1="50" y1="72" x2="60" y2="72" />
+      <path d="M62 68 Q70 58 78 66 Q88 56 92 68" />
+      <path d="M58 50 Q68 38 78 46 Q88 36 94 48" />
+      <path d="M54 32 Q64 20 74 28 Q84 18 92 30" />
+    </>
+  ),
+  cable: (
+    <>
+      <circle cx="30" cy="30" r="20" />
+      <circle cx="30" cy="30" r="12" />
+      <line x1="30" y1="18" x2="30" y2="24" />
+      <path d="M44 44 Q60 60 50 72 Q40 84 60 90 L92 92" />
+      <rect x="62" y="6" width="22" height="30" rx="2" />
+      <line x1="68" y1="6" x2="68" y2="0" />
+      <line x1="78" y1="6" x2="78" y2="0" />
+      <path d="M73 36 Q73 54 88 60" />
     </>
   ),
 };

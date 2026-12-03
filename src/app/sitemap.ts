@@ -5,6 +5,6 @@ const base = "https://psion.systems";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const projects = await getProjects();
-  const pages = ["", "/projects", "/about", "/contact", "/other"];
+  const pages = ["", "/projects", "/about", "/deploy", "/contact", "/other"];
   return [...pages, ...projects.map((p) => `/${p.slug}`)].map((path) => ({ url: `${base}${path}` }));
 }

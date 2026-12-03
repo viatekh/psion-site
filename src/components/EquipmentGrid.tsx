@@ -1,16 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { GearItem, categoryIcon } from "@/data/equipment";
+import { GearItem, categories, categoryIcon } from "@/data/equipment";
 import { GearIcon } from "./GearIcon";
-
-const categories: GearItem["category"][] = [
-  "Decks",
-  "Mixers",
-  "Speakers & PA",
-  "Effects",
-  "Rigging & Cabling",
-];
 
 export function EquipmentGrid({ items }: { items: GearItem[] }) {
   const [filter, setFilter] = useState<GearItem["category"] | null>(null);

@@ -31,31 +31,43 @@ export default async function AboutPage() {
           ))}
         </div>
 
-        <div className="mt-14 grid grid-cols-1 gap-10 sm:grid-cols-2">
-          <div>
-            <p className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-accent">
-              <span aria-hidden>+</span> Services
-            </p>
-            <ul className="mt-3 space-y-1.5">
-              {about.services.map((s) => (
-                <li key={s} className="text-base text-foreground/90">
-                  {s}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-accent">
-              <span aria-hidden>+</span> Creating
-            </p>
-            <ul className="mt-3 space-y-1.5">
-              {about.creating.map((c) => (
-                <li key={c} className="text-base text-foreground/90">
-                  {c}
-                </li>
-              ))}
-            </ul>
-          </div>
+        <section className="mt-14">
+          <p className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-accent">
+            <span aria-hidden>+</span> Services
+          </p>
+          <ol className="mt-4 divide-y divide-line border-y border-line">
+            {about.services.map((s, i) => (
+              <li key={s.name} className="grid grid-cols-[2.5rem_1fr] gap-x-2 py-4 sm:grid-cols-[2.5rem_16rem_1fr] sm:gap-x-6">
+                <span className="pt-1 font-mono text-[10px] tracking-[0.15em] text-muted">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="text-base text-foreground">{s.name}</span>
+                {s.detail && (
+                  <span className="col-start-2 mt-1 text-sm leading-relaxed text-muted sm:col-start-3 sm:mt-0 sm:text-base">
+                    {s.detail}
+                  </span>
+                )}
+              </li>
+            ))}
+          </ol>
+          <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.15em]">
+            <Link href="/deploy" className="text-accent hover:underline">
+              Kit list → Deploy
+            </Link>
+          </p>
+        </section>
+
+        <div className="mt-12">
+          <p className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-accent">
+            <span aria-hidden>+</span> Creating
+          </p>
+          <ul className="mt-3 space-y-1.5">
+            {about.creating.map((c) => (
+              <li key={c} className="text-base text-foreground/90">
+                {c}
+              </li>
+            ))}
+          </ul>
         </div>
 
         <dl className="mt-12 grid grid-cols-2 gap-6 border-l-2 border-line pl-4 sm:grid-cols-3">

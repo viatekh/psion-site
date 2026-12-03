@@ -4,16 +4,26 @@ paragraphs:
   - Since then we've built LED installations, lighting rigs and full show systems for festivals, clubs and artists all over. Nearly all of that work found us by word of mouth.
   - 'Bring us the ambitious stuff: custom LED builds, full show programming, jobs that need one crew who can do the lot. Or the easy stuff: a pair of decks, a PA for the weekend, a couple of moving heads for a birthday. It''s all part of the same system.'
 services:
-  - Stage design
-  - Lighting design & show control installation
-  - Production management
-  - Sound system design & installation
-  - Custom LED design & fabrication
-  - Projection mapping
-  - Rigging & structural install
-  - Power distribution & electrical install
-  - Broadcast & studio installation
-  - DJ & audio equipment hire
+  - name: Lighting design & show control
+    detail: Rigs designed, programmed and run on the night. Avolites, MADRIX, Art-Net.
+  - name: Custom LED
+    detail: LED pieces designed, built and programmed in-house. Dendrite and HexEye started here.
+  - name: Sound system design & install
+    detail: Systems specified, rigged and tuned to the space. Funktion-One, Martin Audio, Void.
+  - name: Stage design
+    detail: Stages and structures, drawn up in Vectorworks and built on site.
+  - name: Projection & video
+    detail: Projection mapping, projectors and media servers, with backup systems when the show can't drop out.
+  - name: Production management
+    detail: One contact from the first call to the get-out.
+  - name: Rigging & structures
+    detail: Truss, poles and our 8 m geodesic dome. PASMA and IPAF certified.
+  - name: Power & electrical
+    detail: Temporary power distribution and electrical installs. City & Guilds 18th Edition.
+  - name: Broadcast & studio installs
+    detail: Radio and recording studios designed and fitted. Radar Radio, Foundation FM.
+  - name: Kit hire
+    detail: DJ, sound, lighting and video kit, with or without crew.
 creating:
   - Festival stages & installations
   - Custom LED artworks
